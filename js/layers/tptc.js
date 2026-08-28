@@ -1709,7 +1709,7 @@ addLayer("tptc_sb", {
             },
 			23: {
 				title: "Super-Booster Upgrade 23",
-                description: "Super-Benerator power also multiply generator base at 10% power.",
+                description: "Super-Generator power also multiply generator base at 10% power.",
                 cost: new Decimal(93),
                 unlocked() { return hasUpgrade("tm",56); }, // The upgrade is only visible when this is true
             },

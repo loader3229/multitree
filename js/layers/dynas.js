@@ -2569,7 +2569,7 @@ addLayer("dynas_so", {
 		5: {
 			requirementDescription: () => "60 Soldiers",
 			done() { return player[this.layer].best.gte(60) },
-			effectDescription: () => "Soldier didn't reset anything. Auto-recruit soldiers. The guardian also provide a second effect."
+			effectDescription: () => "Soldier doesn't reset anything. Auto-recruit soldiers. The guardian also provide a second effect."
 		},
 		6: {
 			requirementDescription: () => "100 Soldiers",
